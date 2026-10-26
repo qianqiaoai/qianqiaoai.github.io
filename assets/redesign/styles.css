@@ -88,6 +88,7 @@ main { float: right; padding: 4em 0 50px; width: calc(100% - 310px); }
 .publication-grid { display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); }
 .publication-grid article { align-items: flex-start; display: flex; gap: 14px; min-height: 126px; }
 .publication-grid img { border-radius: 8px; box-shadow: 3px 3px 6px #888; height: 105px; margin: 5px; object-fit: cover; width: 165px; }
+.publication-grid .publication-figure { object-fit: contain; }
 .publication-grid strong, .publication-grid span { display: block; }
 .publication-grid strong { font-size: .94rem; line-height: 1.25; margin: 4px 0 6px; }
 .publication-grid span { color: #777; font-size: .83rem; font-style: italic; margin-bottom: 7px; }
